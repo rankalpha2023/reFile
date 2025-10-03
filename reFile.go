@@ -210,7 +210,7 @@ func processSingleFile(config *Config, result *Result, filePath string) error {
 	newFilePath := filepath.Join(dir, newName)
 
 	if config.Trial {
-		// log.Printf("[试验] 改名: %s -> %s\n", oldName, newName)
+		log.Printf("[试验] 改名: %s -> %s\n", oldName, newName)
   	result.FilesRenamed++
 		return nil
 	}
